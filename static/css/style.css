@@ -94,3 +94,10 @@ form p { margin: 0.8rem 0; }
     background: #e8f1fb;
     border-left: 4px solid var(--primary);
 }
+
+@media (max-width: 800px) {
+    table {
+        display: block;
+        overflow-x: auto;
+    }
+}

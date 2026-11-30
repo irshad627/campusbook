@@ -22,6 +22,5 @@ class Booking(models.Model):
     denial_reason = models.CharField(max_length=255, blank=True)
     created_at = models.DateTimeField(auto_now_add=True)
 
-    #Makes it easier to display data
     def __str__(self):
         return f"{self.resource} - {self.requester} ({self.start_time:%Y-%m-%d %H:%M})"
