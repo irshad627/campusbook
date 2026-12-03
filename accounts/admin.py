@@ -6,8 +6,7 @@ from .models import User
 
 @admin.register(User)
 class CustomUserAdmin(UserAdmin):
-    #built in var names 
-
+    
     fieldsets = UserAdmin.fieldsets + (
         ("Role", {"fields": ("role",)}),
     )
